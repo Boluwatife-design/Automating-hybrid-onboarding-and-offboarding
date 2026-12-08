@@ -791,7 +791,8 @@ Three steps, in this order:
 <img width="619" height="392" alt="image" src="https://github.com/user-attachments/assets/3abe328e-4fe9-46c9-a94c-7480d1970a93" />
 
 3. **Create item** (SharePoint). Map each column from the Get response details answers. Set Status to `Pending`.
-<img width="632" height="943" alt="image" src="https://github.com/user-attachments/assets/492cd92a-f6c3-4a1a-82f8-287267899eca" />
+<img width="314" height="442" alt="image" src="https://github.com/user-attachments/assets/bd3db751-9344-433c-a845-45ac38653799" />
+
 
 # 19: Form route, part 4: the processor
 
