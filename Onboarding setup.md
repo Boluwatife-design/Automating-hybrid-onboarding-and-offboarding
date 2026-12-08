@@ -90,10 +90,10 @@ Close PowerShell and open a fresh admin window after installing the Graph module
     
         .\New-EmployeeOnboarding.ps1 -FirstName "Ada" -LastName "Okafor" -Department "FINANCE" `
             -Manager "jane.doe" -JobTitle "Financial Analyst" -StartDate "2026-12-01" `
-            -M365Groups "finance-team@linkorgnet.com" `
-            -DistributionLists "finance-all@linkorgnet.com" `
-            -SharedMailboxes "accounts@linkorgnet.com","payments@linkorgnet.com" `
-            -ExchangeAdminUpn "admin@linkorgnet.com" `
+            -M365Groups "finance-team@contoso.com" `
+            -DistributionLists "finance-all@contoso.com" `
+            -SharedMailboxes "accounts@contoso.com","payments@contoso.com" `
+            -ExchangeAdminUpn "admin@contoso.com" `
             -TenantId "<TENANT-ID>" -ClientId "<CLIENT-ID>" -ClientSecret $secureSecret
       #>
       
@@ -119,8 +119,8 @@ Close PowerShell and open a fresh admin window after installing the Graph module
       # Admin who signs in to Exchange Online (only used when lists or shared mailboxes are requested)
       [string]$ExchangeAdminUpn,
   
-      [string]$UpnSuffix       = "linkorgnet.com",
-      [string]$LicenseSkuId    = "f245ecc8-75af-4f8e-b61f-27d8114de5f3",   # from Get-MgSubscribedSku
+      [string]$UpnSuffix       = "contoso.com",
+      [string]$LicenseSkuId    = "f245ecc8-75af-4f8e-b61f-27d8114de5f89",   # from Get-MgSubscribedSku
       [string]$UsageLocation   = "NG",
       [string]$SyncServer      = "DCM-01",                  # server running Entra Connect
       [string]$LogPath         = "C:\Logs\Onboarding",
@@ -130,11 +130,11 @@ Close PowerShell and open a fresh admin window after installing the Graph module
       $ErrorActionPreference = "Stop"
       
       # ---------------- SETTINGS ----------------
-      $BaseOU = "OU=Linkorg-Users,DC=corp,DC=linkorgnet,DC=com"
+      $BaseOU = "OU=contoso-Users,DC=corp,DC=contoso,DC=com"
       
       # ---------------- DEFAULTS FOR EVERY NEW HIRE (email addresses) ----------------
       $DefaultM365Groups        = @()
-      $DefaultDistributionLists = @("employees@linkorgnet.com")   # CHANGE to your real Employees list address
+      $DefaultDistributionLists = @("employees@contoso.com")   # CHANGE to your real Employees list address
       $DefaultSharedMailboxes   = @()
       
       # ---------------- LOGGING ----------------
