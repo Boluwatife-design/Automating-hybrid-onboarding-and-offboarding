@@ -717,6 +717,7 @@ Search for "qest", pick the number, and press Enter at the mailbox question (the
     C:\Scripts\Start-Offboarding.ps1
 
 Read the plan every time. Then do the manual items it lists at the end: OneDrive access for the manager, equipment and badge, and any app that has its own login.
+<img width="885" height="344" alt="image" src="https://github.com/user-attachments/assets/2d6fe6ce-973d-4c9d-a1a3-713e82c1d6ce" />
 
 
 # Step 8: Optional, move leavers to a Disabled OU
