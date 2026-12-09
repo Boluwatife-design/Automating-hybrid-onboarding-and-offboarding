@@ -696,6 +696,7 @@ Never try it on a real leaver first.
       C:\Scripts\Start-Offboarding.ps1
 
 Search for "qest", pick the number, and press Enter at the mailbox question (the manager gets access) and at the license question.
+<img width="1280" height="950" alt="image" src="https://github.com/user-attachments/assets/fd7ab7ef-d617-414a-ac5a-dcadf1b2905e" />
 
 - Read the plan carefully. It lists every group, list and shared mailbox it found and will remove. Type the login name to confirm. An Exchange sign-in window appears at the start, and the run takes roughly 5 to 10 minutes.
 - Verify:
@@ -708,6 +709,7 @@ Search for "qest", pick the number, and press Enter at the mailbox question (the
   - Log: C:\Logs\Offboarding\Offboard_<login>_<time>.log shows the before state and no ERROR lines.
 
 - Clean up the test user by deleting the account in AD and running Start-ADSyncSyncCycle -PolicyType Delta on the sync server. Deleting the user also removes its shared mailbox after the usual 30-day retention.
+<img width="852" height="767" alt="image" src="https://github.com/user-attachments/assets/9221bf84-76d1-4a8a-8716-4a35377f12b6" />
 
 # Step 7: Everyday use
 
